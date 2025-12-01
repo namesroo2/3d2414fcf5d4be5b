@@ -1,0 +1,8 @@
+Video URL:
+https://namesroo2.github.io/player/?list=https://raw.githubusercontent.com/namesroo2/3d2414fcf5d4be5b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://namesroo2.github.io/player/?list=https://raw.githubusercontent.com/namesroo2/3d2414fcf5d4be5b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/N6prYZQJ/Toonworld4all-Regular-Show-S03-E07-Slam-Dunk-1080p-HEVC-10bit-NF-WEB-DL-DUAL-ESub-thumbnail.jpg
